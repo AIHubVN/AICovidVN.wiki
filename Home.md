@@ -1,6 +1,6 @@
 # AICovidVN
 
-[Introduction] (https://github.com/AIHubVN/AICovidVN/wiki/Introduction)
+[Introduction](https://github.com/AIHubVN/AICovidVN/wiki/Introduction)
 
 * Objectives
 * Plans
