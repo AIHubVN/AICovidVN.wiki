@@ -14,7 +14,7 @@ Datasets
 Solutions
 * Research
 * Baselines
-This is [an example](http://example.com/ "Title") inline link.
+
 Applications
 * CallBot Centre
 * FPT.AI Apps
