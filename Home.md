@@ -7,15 +7,15 @@
 * Press Releases
 * About Us
 
-Datasets
+[Datasets](https://github.com/AIHubVN/AICovidVN/wiki/Datasets)
 
 * Master Data
 
-Solutions
+[Solutions](https://github.com/AIHubVN/AICovidVN/wiki/Solution)
 * Research
 * Baselines
 
-Applications
+[Applications](https://github.com/AIHubVN/AICovidVN/wiki/Applications)
 * CallBot Centre
 * FPT.AI Apps
 * ReML.AI Apps
